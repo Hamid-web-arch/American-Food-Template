@@ -250,7 +250,7 @@ nav a {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 20px;
-  padding: 0 40px;
+  padding: 0 20px;
 }
 
 #most-popular .left {
@@ -415,7 +415,7 @@ nav a {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 30px;
-  padding: 40px;
+  padding: 40px 20px;
   box-shadow:
     rgba(50, 50, 93, 0.25) 0px 30px 60px -12px,
     rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
@@ -703,6 +703,13 @@ img {
   max-width: 100%;
 }
 
+/* ---------- <=1300px : most-popular row wraps before the 1200px breakpoint ---------- */
+@media (max-width: 1300px) {
+  #most-popular .all-images {
+    justify-content: center;
+  }
+}
+
 /* ---------- <=1200px : large tablets / small desktops ---------- */
 @media (max-width: 1200px) {
   nav ul {
@@ -777,10 +784,10 @@ img {
   }
 
   .header-mid {
-    flex-direction: column;
-    justify-content: center;
+    display: block;
+    position: relative;
     height: auto;
-    padding: 40px 0 60px;
+    padding: 40px 0 452px;
   }
 
   .header-mid-info {
@@ -793,8 +800,13 @@ img {
   }
 
   .header-mid-images {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    margin-left: -225px;
     height: 480px;
-    margin: 0 auto;
+    transform: scale(0.9);
+    transform-origin: center bottom;
   }
 
   /* MOST POPULAR */
@@ -884,9 +896,17 @@ img {
     font-size: 18px;
   }
 
+  .header-mid {
+    padding-bottom: 396px;
+  }
+
   .header-mid-images {
-    transform: scale(0.8);
     height: 420px;
+    transform: scale(0.8);
+  }
+
+  .header-mid-images .price {
+    left: -10%;
   }
 
   #choose-enjoy .head-text h2 {
@@ -946,10 +966,17 @@ img {
     padding: 8px 12px;
   }
 
+  .header-mid {
+    padding-bottom: 300px;
+  }
+
   .header-mid-images {
-    transform: scale(0.62);
     height: 360px;
-    margin-top: -40px;
+    transform: scale(0.62);
+  }
+
+  .header-mid-images .price {
+    left: -5%;
   }
 
   #most-popular {
