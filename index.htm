@@ -35,6 +35,16 @@
             <div class="header-logo">
               <img src="img/logo1.png" alt="logo" />
             </div>
+            <!-- MOBILE MENU TOGGLE -->
+            <button
+              class="menu-toggle"
+              id="menuToggle"
+              aria-label="Toggle navigation"
+              aria-expanded="false"
+              aria-controls="mainNav"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
             <!-- HEADER NAVBAR -->
             <div class="header-navbar">
               <div class="navbar-top">
@@ -43,7 +53,7 @@
                 </div>
                 <span>Express Delivery +1 234 567 890</span>
               </div>
-              <nav>
+              <nav id="mainNav">
                 <ul>
                   <li><a href="#">home</a></li>
                   <li><a href="#">menu</a></li>
@@ -267,5 +277,7 @@
         </div>
       </section>
     </footer>
+    <!-- MAIN JS -->
+    <script src="js/main.js"></script>
   </body>
 </html>
